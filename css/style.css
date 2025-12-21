@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    background-color: rgb(108, 249, 108);
+}
+
+.card {
+    perspective: 1000px;
+}
+
+.card-inner {
+    margin: 300px;
+    width: 320px;
+    height: 400px;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: 0.6s ease-in-out;
+}
+
+.card-inner:hover {
+    transform: rotateY(180deg);
+}
+
+
+.card-back,
+.card-front {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    padding: 5px;
+    border-radius: 10px;
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+}
+
+.card-front {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+}
+
+.card-front img {
+    width: 300px;
+    height: 390px;
+    position: absolute;
+}
+
+.card-back {
+    width: 100%;
+    height: 100%;
+    background-color: white;
+
+}
+
+.profil-img {
+    width: 100%;
+    height: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profil-img img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid rgb(0, 0, 0);
+}
+
+.profil-info {
+    width: 100%;
+    height: 60%;
+    text-align: center;
+    padding-top: 30px;
+}
+
+.profil-info ul {
+    display: flex;
+    justify-content: center;
+    padding-top: 30px;
+}
+
+
+.profil-info ul li a i {
+    font-size: 30px;
+    background-color: rgb(21, 255, 255);
+    border: 3px solid aquamarine;
+    border-radius: 50%;
+}
